@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Custom</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Trini Solusi Teknologi</Company_Name>
+    <Address_1></Address_1>
+    <City_Town>Jakarta</City_Town>
+    <State_Province>DKI Jakarta</State_Province>
+    <Zip_Postal_Code></Zip_Postal_Code>
+    <Country>Indonesia</Country>
+    <Company_WebSite_URL>https://github.com/CapsuleCorpIndonesia/screenshot-app-releases</Company_WebSite_URL>
+    <Contact_First_Name>Kevin</Contact_First_Name>
+    <Contact_Last_Name></Contact_Last_Name>
+    <Contact_Email></Contact_Email>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Copy Cut</Program_Name>
+    <Program_Version>0.2.0</Program_Version>
+    <Program_Release_Month>02</Program_Release_Month>
+    <Program_Release_Day>19</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Cost_Other_Code></Program_Cost_Other_Code>
+    <Program_Cost_Other></Program_Cost_Other>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10,Win11</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Initial release</Program_Change_Info>
+    <Program_Specific_Category>Utilities</Program_Specific_Category>
+    <Program_Category_Class>System Utilities::Clipboard Tools</Program_Category_Class>
+    <Program_System_Requirements>Windows 10 or later, 64-bit</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>5428790</File_Size_Bytes>
+      <File_Size_K>5301</File_Size_K>
+      <File_Size_MB>5.18</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count></Expire_Count>
+      <Expire_Based_On></Expire_Based_On>
+      <Expire_Other_Info></Expire_Other_Info>
+      <Expire_Month></Expire_Month>
+      <Expire_Day></Expire_Day>
+      <Expire_Year></Expire_Year>
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>screenshot, screen capture, snipping tool, clipboard, copy cut, productivity</Keywords>
+      <Char_Desc_45>Screenshot capture tool for Windows</Char_Desc_45>
+      <Char_Desc_80>A powerful screenshot capture tool with macOS-style keyboard shortcuts for Windows</Char_Desc_80>
+      <Char_Desc_250>Copy Cut is a screenshot capture tool for Windows with macOS-style keyboard shortcuts. Capture screen regions with Ctrl+Shift+4, fullscreen with Ctrl+Shift+3. Auto copy to clipboard, save to file. Built with Tauri for fast, lightweight performance.</Char_Desc_250>
+      <Char_Desc_450>Copy Cut is a professional screenshot capture tool for Windows inspired by the macOS screenshot experience. Use keyboard shortcuts like Ctrl+Shift+4 to capture screen regions and Ctrl+Shift+3 for fullscreen capture. Screenshots are automatically copied to clipboard and can be saved to file. Features a clean modern interface and lightweight performance built with Tauri. Free to download with optional premium subscription for advanced features.</Char_Desc_450>
+      <Char_Desc_2000>Copy Cut is a professional screenshot capture tool for Windows inspired by the macOS screenshot experience.
+
+Features:
+- Region capture with Ctrl+Shift+4
+- Fullscreen capture with Ctrl+Shift+3
+- Auto copy to clipboard
+- Save to file
+- Clean modern interface
+- Lightweight performance (built with Tauri)
+
+Copy Cut brings the simplicity and elegance of macOS screenshots to Windows. Free to download with optional premium subscription for advanced features.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://github.com/CapsuleCorpIndonesia/screenshot-app-releases</Application_Info_URL>
+      <Application_Order_URL></Application_Order_URL>
+      <Application_Screenshot_URL></Application_Screenshot_URL>
+      <Application_Icon_URL></Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/CapsuleCorpIndonesia/screenshot-app-releases/main/pad_file.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/CapsuleCorpIndonesia/screenshot-app-releases/releases/download/v0.2.0/copycut_0.2.0_x64-setup.exe</Primary_Download_URL>
+      <Secondary_Download_URL></Secondary_Download_URL>
+      <Additional_Download_URL_1></Additional_Download_URL_1>
+      <Additional_Download_URL_2></Additional_Download_URL_2>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
